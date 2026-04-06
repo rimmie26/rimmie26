@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rimjhim Chaudhary 👋
 
-<!--
-**rimmie26/rimmie26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE student at IIITDM Jabalpur  
+💻 Interested in Software Development, Android Development, DBMS, and Drone Technology  
+🚀 Currently working on Python, Kotlin, MySQL, and real-world development projects  
 
-Here are some ideas to get you started:
+## Skills
+- Languages: C, C++, Python, Java, Kotlin
+- Web: HTML, CSS, JavaScript
+- Database: MySQL
+- Tools: Git, GitHub, Android Studio, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- NIDAR – Developed the frontend of a ground control station interface for monitoring, visualization, and management.
+- Mental Health Analyzer – Built an analysis-based project to detect mental health risk patterns from user input and provide useful insights.
+- samAIra Productivity Assistant – Created a smart productivity assistant to help users manage tasks, stay organized, and improve efficiency.
+- Career Guidance DBMS – Designed a database management system for structured career guidance and efficient data handling.
+
+## Achievements
+- Gold in NIDAR
+- 1st place in Udaan Micro Class Fixed Wing Design Competition
+- Shortlisted in SIH 2025
+- CodeChef 3⭐
+
+## Connect with me
+- LinkedIn: https://www.linkedin.com/in/rimjhim-chaudhary/
+- Email: rimjhimchaudhary26@gmail.com
